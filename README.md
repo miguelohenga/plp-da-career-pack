@@ -5,5 +5,5 @@
 *   **Pinned Repositories:**
     *   [Capstone Project: Mobile Money Adoption](https://github.com/miguelohenga/plp-capstone-A-hose-ohenga)
     *   [Fintech Growth Analytics](https://github.com/miguelohenga/plp-da-a7-pesapap-growth-analysis)
-    *   [Student EDA & Visual Report](https://github.com/miguelohenga/plp-da-a4-student-eda-and-board-report)
+    *   [Student EDA & Visual Report](https://github.com/miguelohenga/plp-da-a4-student-edu-and-board-report)
 *   **LinkedIn Capstone Post:** https://lnkd.in/p/d6NQyGt4
